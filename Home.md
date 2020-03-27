@@ -1,5 +1,6 @@
 Welcome to the Progect_0 wiki!
-Притула Ярослав
+
+Slavko Prytula
 
 
 # Домашнє завдання №0
